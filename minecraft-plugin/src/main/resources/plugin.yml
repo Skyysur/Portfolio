@@ -1,0 +1,14 @@
+name: ParticleSpectacle
+version: 1.0.0
+main: com.portfolio.particleshow.ParticleSpectaclePlugin
+api-version: '1.21'
+authors: [Codex]
+description: 8 massive particle+sound displays lasting 15-20 seconds.
+commands:
+  spectacle:
+    description: Trigger huge particle shows.
+    usage: /spectacle <list|start|stop> [show]
+    aliases: [showfx, pshow]
+permissions:
+  particlespectacle.use:
+    default: op
